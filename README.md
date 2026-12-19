@@ -29,4 +29,4 @@ For nearly three years at Barnksforte Technologies, I've built backend and full-
 
 Open to software, backend, AI and machine learning engineering roles.
 
-[LinkedIn](https://www.linkedin.com/in/salma-k-375788184/)
+[LinkedIn](https://www.linkedin.com/in/salmakabir/)
